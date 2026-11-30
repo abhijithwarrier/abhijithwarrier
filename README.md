@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.11.28  <a href="https://awdevrethought.com/learning/MTc5NTgxMjk5NjExMw/">AW Dev Rethought Flash: SAP Hit by &quot;Project Granite&quot; Security Incident</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.11.30  <a href="https://awdevrethought.com/learning/MTc5NTk2MzUzODgwNQ/">Embedded Engineering: Why Firmware Updates Are the Hardest Deploy You Will Ever Do</a>
++ 2026.11.28  <a href="https://awdevrethought.com/learning/MTc5NTgxMjk5NjExMw/">AW Dev Rethought Flash: SAP Hit by &quot;Project Granite&quot; Security Incident</a>
 + 2026.11.27  <a href="https://awdevrethought.com/learning/MTc5NDc3MDc5ODk0Nw/">Architecture Realities: The Hidden Cost of Multi-Tenancy</a>
 + 2026.11.26  <a href="https://awdevrethought.com/learning/MTc5NTU0NjUyNTk2OA/">Security Realities: Amazon Caught AI Agents Finding a Zero-Day in 11 Minutes</a>
 + 2026.11.26  <a href="https://awdevrethought.com/learning/MTc5NTcwODMxMTEzNg/">AW Dev Rethought Flash: Drupal Takeover Flaw Under Attack a Day After Its Patch</a>
-+ 2026.11.25  <a href="https://awdevrethought.com/learning/MTc5NTU4MDUyNTA1Mg/">AW Dev Rethought Flash: Microsoft Declares Code Red After the Outlook Outage</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
