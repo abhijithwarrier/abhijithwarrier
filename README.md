@@ -255,16 +255,16 @@ class AbhijithWarrier(Engineer):
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=uPYTKzaKFeM"><img src="https://i.ytimg.com/vi/uPYTKzaKFeM/hq720.jpg" alt="Versus: Containers vs Virtual Machines — Who Really Owns the Kernel? 🐳" width="100%"/></a>
+      <a href="https://www.youtube.com/watch?v=uPYTKzaKFeM"><b>Versus: Containers vs Virtual Machines — Who Really Owns the Kernel? 🐳</b></a><br/><code>2026.12.02</code>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=zNs02_iYEMI"><img src="https://i.ytimg.com/vi/zNs02_iYEMI/hq720.jpg" alt="SAP Hacked? What&#x27;s Actually Confirmed (and What Isn&#x27;t) 🚨 #flash #sap #supplychainsecurity #security" width="100%"/></a>
       <a href="https://www.youtube.com/watch?v=zNs02_iYEMI"><b>SAP Hacked? What&#x27;s Actually Confirmed (and What Isn&#x27;t) 🚨 #flash #sap #supplychainsecurity #security</b></a><br/><code>2026.11.30</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=zYL4BfpjCog"><img src="https://i.ytimg.com/vi/zYL4BfpjCog/hq720.jpg" alt="AI Crash Course: Day 5 — Reinforcement Learning, From 27 Steps Into a Hole to the Shortest Path 🤖" width="100%"/></a>
       <a href="https://www.youtube.com/watch?v=zYL4BfpjCog"><b>AI Crash Course: Day 5 — Reinforcement Learning, From 27 Steps Into a Hole to the Shortest Path 🤖</b></a><br/><code>2026.11.28</code>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.youtube.com/watch?v=lxithBhcafs"><img src="https://i.ytimg.com/vi/lxithBhcafs/hq720.jpg" alt="Rethink the Concept: $3.79 Billion in One Day — How GTA 6 Delivered a 210 GB Game to Millions 🎮" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=lxithBhcafs"><b>Rethink the Concept: $3.79 Billion in One Day — How GTA 6 Delivered a 210 GB Game to Millions 🎮</b></a><br/><code>2026.11.27</code>
     </td>
   </tr>
 </table>
