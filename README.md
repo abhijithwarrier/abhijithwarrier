@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.02  <a href="https://awdevrethought.com/learning/MTc5NDE2NjM0MDc4MA/">Security Realities: Finding Vulnerabilities Got Cheap. Triage Didn’t.</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.03  <a href="https://awdevrethought.com/learning/MTc5NjMxNDU2MzIyMw/">AW Dev Rethought Flash: NSA Urges Immediate Encryption Upgrade After AI Discoveries</a>
++ 2026.12.03  <a href="https://awdevrethought.com/learning/MTc5NjI3MTYxNTY2Nw/">Model Watch: Amazon Ergo Is Here. Can AWS Win the Model Race?</a>
++ 2026.12.02  <a href="https://awdevrethought.com/learning/MTc5NDE2NjM0MDc4MA/">Security Realities: Finding Vulnerabilities Got Cheap. Triage Didn’t.</a>
 + 2026.12.01  <a href="https://awdevrethought.com/learning/MTc5NjA2MTY2NDQ5Mg/">AW Dev Rethought Flash: Hackers Are Exploiting WP Rocket on WordPress Sites</a>
 + 2026.11.30  <a href="https://awdevrethought.com/learning/MTc5NTk2MzUzODgwNQ/">Embedded Engineering: Why Firmware Updates Are the Hardest Deploy You Will Ever Do</a>
-+ 2026.11.28  <a href="https://awdevrethought.com/learning/MTc5NTgxMjk5NjExMw/">AW Dev Rethought Flash: SAP Hit by &quot;Project Granite&quot; Security Incident</a>
-+ 2026.11.27  <a href="https://awdevrethought.com/learning/MTc5NDc3MDc5ODk0Nw/">Architecture Realities: The Hidden Cost of Multi-Tenancy</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
