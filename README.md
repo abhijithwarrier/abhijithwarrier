@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.03  <a href="https://awdevrethought.com/learning/MTc5NjMxNDU2MzIyMw/">AW Dev Rethought Flash: NSA Urges Immediate Encryption Upgrade After AI Discoveries</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.05  <a href="https://awdevrethought.com/learning/MTc5NjQxNTU1NjIzOQ/">AW Dev Rethought Radar | December Open &lpar;Nov 29 – Dec 5&rpar;</a>
++ 2026.12.04  <a href="https://awdevrethought.com/learning/MTc5NDMzNzY2NTgwNQ/">Systems Realities: The Illusion of Control in Distributed Systems</a>
++ 2026.12.03  <a href="https://awdevrethought.com/learning/MTc5NjMxNDU2MzIyMw/">AW Dev Rethought Flash: NSA Urges Immediate Encryption Upgrade After AI Discoveries</a>
 + 2026.12.03  <a href="https://awdevrethought.com/learning/MTc5NjI3MTYxNTY2Nw/">Model Watch: Amazon Ergo Is Here. Can AWS Win the Model Race?</a>
 + 2026.12.02  <a href="https://awdevrethought.com/learning/MTc5NDE2NjM0MDc4MA/">Security Realities: Finding Vulnerabilities Got Cheap. Triage Didn’t.</a>
-+ 2026.12.01  <a href="https://awdevrethought.com/learning/MTc5NjA2MTY2NDQ5Mg/">AW Dev Rethought Flash: Hackers Are Exploiting WP Rocket on WordPress Sites</a>
-+ 2026.11.30  <a href="https://awdevrethought.com/learning/MTc5NTk2MzUzODgwNQ/">Embedded Engineering: Why Firmware Updates Are the Hardest Deploy You Will Ever Do</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
