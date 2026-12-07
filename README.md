@@ -255,16 +255,16 @@ class AbhijithWarrier(Engineer):
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=pNb5ZPySIYk"><img src="https://i.ytimg.com/vi/pNb5ZPySIYk/hq720.jpg" alt="What Went Wrong: Heartbleed - How One Missing Check Leaked Half a Million Servers&#x27; Memory 🩸 #cyber" width="100%"/></a>
+      <a href="https://www.youtube.com/watch?v=pNb5ZPySIYk"><b>What Went Wrong: Heartbleed - How One Missing Check Leaked Half a Million Servers&#x27; Memory 🩸 #cyber</b></a><br/><code>2026.12.07</code>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=1AnDyfsltJ8"><img src="https://i.ytimg.com/vi/1AnDyfsltJ8/hq720.jpg" alt="AI Frontiers: Amazon Gave Away a 1.1 Trillion Parameter AI Model. Here&#x27;s the Catch ⚡ #aws #aimodel" width="100%"/></a>
       <a href="https://www.youtube.com/watch?v=1AnDyfsltJ8"><b>AI Frontiers: Amazon Gave Away a 1.1 Trillion Parameter AI Model. Here&#x27;s the Catch ⚡ #aws #aimodel</b></a><br/><code>2026.12.06</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=IadVa77U0q0"><img src="https://i.ytimg.com/vi/IadVa77U0q0/hq720.jpg" alt="AI Crash Course: Day 6 — NumPy Ran 20× Faster Than Python, and the Simplest Model Won 🧰 #ai #ml" width="100%"/></a>
       <a href="https://www.youtube.com/watch?v=IadVa77U0q0"><b>AI Crash Course: Day 6 — NumPy Ran 20× Faster Than Python, and the Simplest Model Won 🧰 #ai #ml</b></a><br/><code>2026.12.05</code>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.youtube.com/watch?v=B_WIYSQ7tHI"><img src="https://i.ytimg.com/vi/B_WIYSQ7tHI/hq720.jpg" alt="Unseen: Private Mode Won&#x27;t Hide You — How Websites Fingerprint Your Browser 🕵️ #privacy #security" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=B_WIYSQ7tHI"><b>Unseen: Private Mode Won&#x27;t Hide You — How Websites Fingerprint Your Browser 🕵️ #privacy #security</b></a><br/><code>2026.12.04</code>
     </td>
   </tr>
 </table>
