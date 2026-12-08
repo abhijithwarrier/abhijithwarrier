@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.07  <a href="https://awdevrethought.com/learning/MTc5NjQ2OTc5NDQyMg/">Performance Realities: Why Caching Moves the Problem Instead of Solving It</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.08  <a href="https://awdevrethought.com/learning/MTc5NjcwNTcxMDc1OQ/">AW Dev Rethought Flash: Microsoft Exchange Zero-Day Under Attack, No Patch Yet</a>
++ 2026.12.07  <a href="https://awdevrethought.com/learning/MTc5NjQ2OTc5NDQyMg/">Performance Realities: Why Caching Moves the Problem Instead of Solving It</a>
 + 2026.12.05  <a href="https://awdevrethought.com/learning/MTc5NjQxNTU1NjIzOQ/">AW Dev Rethought Radar | December Open &lpar;Nov 29 – Dec 5&rpar;</a>
 + 2026.12.04  <a href="https://awdevrethought.com/learning/MTc5NDMzNzY2NTgwNQ/">Systems Realities: The Illusion of Control in Distributed Systems</a>
 + 2026.12.03  <a href="https://awdevrethought.com/learning/MTc5NjI3MTYxNTY2Nw/">Model Watch: Amazon Ergo Is Here. Can AWS Win the Model Race?</a>
-+ 2026.12.03  <a href="https://awdevrethought.com/learning/MTc5NjMxNDU2MzIyMw/">AW Dev Rethought Flash: NSA Urges Immediate Encryption Upgrade After AI Discoveries</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
