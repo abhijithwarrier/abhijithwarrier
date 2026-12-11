@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.10  <a href="https://awdevrethought.com/learning/MTc5Njg3OTI2ODE3Nw/">AW Dev Rethought Flash: Microsoft Warns AI Agents Now Speak a Secret Language</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.11  <a href="https://awdevrethought.com/learning/MTc5NjQ3MjIzNDU5NA/">ML in Production: The Labelling Pipeline Nobody Budgets For</a>
++ 2026.12.10  <a href="https://awdevrethought.com/learning/MTc5Njg3OTI2ODE3Nw/">AW Dev Rethought Flash: Microsoft Warns AI Agents Now Speak a Secret Language</a>
 + 2026.12.09  <a href="https://awdevrethought.com/learning/MTc5NjQ3MTE1MzcwNg/">Silicon Internals: Why Memory Bandwidth Became the Real Bottleneck</a>
 + 2026.12.08  <a href="https://awdevrethought.com/learning/MTc5NjcwNTcxMDc1OQ/">AW Dev Rethought Flash: Microsoft Exchange Zero-Day Under Attack, No Patch Yet</a>
 + 2026.12.07  <a href="https://awdevrethought.com/learning/MTc5NjQ2OTc5NDQyMg/">Performance Realities: Why Caching Moves the Problem Instead of Solving It</a>
-+ 2026.12.05  <a href="https://awdevrethought.com/learning/MTc5NjQxNTU1NjIzOQ/">AW Dev Rethought Radar | December Open &lpar;Nov 29 – Dec 5&rpar;</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
