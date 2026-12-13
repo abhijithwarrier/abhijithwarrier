@@ -255,16 +255,16 @@ class AbhijithWarrier(Engineer):
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=SgEbd9G3Bo4"><img src="https://i.ytimg.com/vi/SgEbd9G3Bo4/hq720.jpg" alt="AI Crash Course: Day 7 — We Trained a Neural Network in 19 Seconds. It Read 97.4% of Handwriting 🧠" width="100%"/></a>
+      <a href="https://www.youtube.com/watch?v=SgEbd9G3Bo4"><b>AI Crash Course: Day 7 — We Trained a Neural Network in 19 Seconds. It Read 97.4% of Handwriting 🧠</b></a><br/><code>2026.12.12</code>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=irVA-SEBsvM"><img src="https://i.ytimg.com/vi/irVA-SEBsvM/hq720.jpg" alt="Unseen: Your Printer Secretly Signs Every Page — The Hidden Yellow Dots 🖨️" width="100%"/></a>
       <a href="https://www.youtube.com/watch?v=irVA-SEBsvM"><b>Unseen: Your Printer Secretly Signs Every Page — The Hidden Yellow Dots 🖨️</b></a><br/><code>2026.12.11</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=ZYqms3Bk4xc"><img src="https://i.ytimg.com/vi/ZYqms3Bk4xc/hq720.jpg" alt="Behind the App: Your Keyboard Learned From Millions of People. Without Reading Their Texts ⌨️" width="100%"/></a>
       <a href="https://www.youtube.com/watch?v=ZYqms3Bk4xc"><b>Behind the App: Your Keyboard Learned From Millions of People. Without Reading Their Texts ⌨️</b></a><br/><code>2026.12.09</code>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.youtube.com/watch?v=pNb5ZPySIYk"><img src="https://i.ytimg.com/vi/pNb5ZPySIYk/hq720.jpg" alt="What Went Wrong: Heartbleed - How One Missing Check Leaked Half a Million Servers&#x27; Memory 🩸 #cyber" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=pNb5ZPySIYk"><b>What Went Wrong: Heartbleed - How One Missing Check Leaked Half a Million Servers&#x27; Memory 🩸 #cyber</b></a><br/><code>2026.12.07</code>
     </td>
   </tr>
 </table>
