@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.18  <a href="https://awdevrethought.com/learning/MTc5NzE3NzgwNjAwMg/">Database Internals: The Index You Added That Made Everything Slower</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.19  <a href="https://awdevrethought.com/learning/MTc5NzYxNjE0Njk1MQ/">AW Dev Rethought Radar | Trust &amp; Capacity &lpar;Dec 13 – Dec 19&rpar;</a>
++ 2026.12.18  <a href="https://awdevrethought.com/learning/MTc5NzE3NzgwNjAwMg/">Database Internals: The Index You Added That Made Everything Slower</a>
 + 2026.12.17  <a href="https://awdevrethought.com/learning/MTc5NzUyNDgyMDgwNw/">AW Dev Rethought Flash: Max-Severity Cisco ASA and FTD VPN Flaw Under Attack</a>
 + 2026.12.16  <a href="https://awdevrethought.com/learning/MTc5NzE3NjkxNTAyMQ/">AWS Unpacked: Why Your AWS Bill Is a Design Document</a>
 + 2026.12.15  <a href="https://awdevrethought.com/learning/MTc5NzI3Njg4NDcwNA/">AW Dev Rethought Flash: Microsoft Azure Outage Forces 287 IndiGo Cancellations</a>
-+ 2026.12.14  <a href="https://awdevrethought.com/learning/MTc5NzE3NjE3MTE5MQ/">Regulation Watch: The AI Act and the Engineering Work Nobody Costed</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
