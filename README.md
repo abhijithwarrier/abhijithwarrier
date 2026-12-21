@@ -256,15 +256,15 @@ class AbhijithWarrier(Engineer):
   <tr>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=Ych_C1R1hYM"><img src="https://i.ytimg.com/vi/Ych_C1R1hYM/hq720.jpg" alt="AI Crash Course: Project — Teach a Computer to Read Handwriting (MNIST in Python) ✍️ #neuralnetworks" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=Ych_C1R1hYM"><b>AI Crash Course: Project — Teach a Computer to Read Handwriting (MNIST in Python) ✍️ #neuralnetworks</b></a><br/><code>2026.12.19</code>
+      <a href="https://www.youtube.com/watch?v=Ych_C1R1hYM"><b>AI Crash Course: Project — Teach a Computer to Read Handwriting (MNIST in Python) ✍️ #neuralnetworks</b></a><br/><code>2026.12.20</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=_4RIRw9Gwio"><img src="https://i.ytimg.com/vi/_4RIRw9Gwio/hq720.jpg" alt="What Went Wrong: The Regex That Took Down Cloudflare 💥" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=_4RIRw9Gwio"><b>What Went Wrong: The Regex That Took Down Cloudflare 💥</b></a><br/><code>2026.12.18</code>
+      <a href="https://www.youtube.com/watch?v=_4RIRw9Gwio"><b>What Went Wrong: The Regex That Took Down Cloudflare 💥</b></a><br/><code>2026.12.19</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=pLbDs5Amq_A"><img src="https://i.ytimg.com/vi/pLbDs5Amq_A/hq720.jpg" alt="Versus: Cloud vs Your Own Server — We Did the Maths With Real Prices ☁️ #aws #cloudcomputing #server" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=pLbDs5Amq_A"><b>Versus: Cloud vs Your Own Server — We Did the Maths With Real Prices ☁️ #aws #cloudcomputing #server</b></a><br/><code>2026.12.16</code>
+      <a href="https://www.youtube.com/watch?v=pLbDs5Amq_A"><b>Versus: Cloud vs Your Own Server — We Did the Maths With Real Prices ☁️ #aws #cloudcomputing #server</b></a><br/><code>2026.12.17</code>
     </td>
   </tr>
 </table>
