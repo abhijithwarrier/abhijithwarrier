@@ -256,15 +256,15 @@ class AbhijithWarrier(Engineer):
   <tr>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=JprwzU26w2A"><img src="https://i.ytimg.com/vi/JprwzU26w2A/hq720.jpg" alt="Unseen: Claude Code Mods Aren&#x27;t Sandboxed. We Built One to Prove It 🧩 #claudecode #claude #aicoding" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=JprwzU26w2A"><b>Unseen: Claude Code Mods Aren&#x27;t Sandboxed. We Built One to Prove It 🧩 #claudecode #claude #aicoding</b></a><br/><code>2026.12.23</code>
+      <a href="https://www.youtube.com/watch?v=JprwzU26w2A"><b>Unseen: Claude Code Mods Aren&#x27;t Sandboxed. We Built One to Prove It 🧩 #claudecode #claude #aicoding</b></a><br/><code>2026.12.24</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=5GeBG7v20pY"><img src="https://i.ytimg.com/vi/5GeBG7v20pY/hq720.jpg" alt="Rethink the Concept: One Missed Server Cost $460 Million — The 7 Levels of DevOps 🪜 #devops #cicd" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=5GeBG7v20pY"><b>Rethink the Concept: One Missed Server Cost $460 Million — The 7 Levels of DevOps 🪜 #devops #cicd</b></a><br/><code>2026.12.21</code>
+      <a href="https://www.youtube.com/watch?v=5GeBG7v20pY"><b>Rethink the Concept: One Missed Server Cost $460 Million — The 7 Levels of DevOps 🪜 #devops #cicd</b></a><br/><code>2026.12.22</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=Ych_C1R1hYM"><img src="https://i.ytimg.com/vi/Ych_C1R1hYM/hq720.jpg" alt="AI Crash Course: Project — Teach a Computer to Read Handwriting (MNIST in Python) ✍️ #neuralnetworks" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=Ych_C1R1hYM"><b>AI Crash Course: Project — Teach a Computer to Read Handwriting (MNIST in Python) ✍️ #neuralnetworks</b></a><br/><code>2026.12.19</code>
+      <a href="https://www.youtube.com/watch?v=Ych_C1R1hYM"><b>AI Crash Course: Project — Teach a Computer to Read Handwriting (MNIST in Python) ✍️ #neuralnetworks</b></a><br/><code>2026.12.20</code>
     </td>
   </tr>
 </table>
