@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.23  <a href="https://awdevrethought.com/learning/MTc5Nzk3MjE5MjY2NQ/">AW Dev Rethought Flash: Exploited ServiceNow AI Platform Flaw Lands in KEV</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.25  <a href="https://awdevrethought.com/learning/MTc5Nzc3OTI2NTExNQ/">Observability in Practice: Cardinality Is the Hidden Cost of Observability</a>
++ 2026.12.25  <a href="https://awdevrethought.com/learning/MTc5ODEzMTgxMjMzMQ/">AW Dev Rethought Flash: Microsoft Warns Unpatched SMB Flaw Defeats Signing</a>
++ 2026.12.23  <a href="https://awdevrethought.com/learning/MTc5Nzk3MjE5MjY2NQ/">AW Dev Rethought Flash: Exploited ServiceNow AI Platform Flaw Lands in KEV</a>
 + 2026.12.23  <a href="https://awdevrethought.com/learning/MTc5Nzc3ODE4MjA3NA/">Developer Tools: What an AI Coding Agent Actually Does to Your Codebase</a>
 + 2026.12.22  <a href="https://awdevrethought.com/learning/MTc5Nzk0MjcxNTU4OA/">AW Dev Rethought Flash: Coinbase KYC Data Exposed in AU10TIX Vendor Breach</a>
-+ 2026.12.22  <a href="https://awdevrethought.com/learning/MTc5Nzk1NzYxODI0MQ/">AW Dev Rethought Flash: Ivanti Pulls Cloud ITSM Offline After AI-Driven Attack</a>
-+ 2026.12.21  <a href="https://awdevrethought.com/learning/MTc5NzQ0ODU5MDg4Nw/">Security Realities: When Security Becomes an Engineering Tax</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
