@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.25  <a href="https://awdevrethought.com/learning/MTc5Nzc3OTI2NTExNQ/">Observability in Practice: Cardinality Is the Hidden Cost of Observability</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.26  <a href="https://awdevrethought.com/learning/MTc5ODIxODExNjQyNA/">AW Dev Rethought Radar | Keys, Code &amp; Capital &lpar;Dec 20 – Dec 26&rpar;</a>
++ 2026.12.25  <a href="https://awdevrethought.com/learning/MTc5Nzc3OTI2NTExNQ/">Observability in Practice: Cardinality Is the Hidden Cost of Observability</a>
++ 2026.12.25  <a href="https://awdevrethought.com/learning/MTc5ODIwMjQzNzkwOA/">AW Dev Rethought Flash: Backdoor Found in Debian and Ubuntu&#39;s anacron Package</a>
 + 2026.12.25  <a href="https://awdevrethought.com/learning/MTc5ODEzMTgxMjMzMQ/">AW Dev Rethought Flash: Microsoft Warns Unpatched SMB Flaw Defeats Signing</a>
 + 2026.12.23  <a href="https://awdevrethought.com/learning/MTc5Nzk3MjE5MjY2NQ/">AW Dev Rethought Flash: Exploited ServiceNow AI Platform Flaw Lands in KEV</a>
-+ 2026.12.23  <a href="https://awdevrethought.com/learning/MTc5Nzc3ODE4MjA3NA/">Developer Tools: What an AI Coding Agent Actually Does to Your Codebase</a>
-+ 2026.12.22  <a href="https://awdevrethought.com/learning/MTc5Nzk0MjcxNTU4OA/">AW Dev Rethought Flash: Coinbase KYC Data Exposed in AU10TIX Vendor Breach</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
