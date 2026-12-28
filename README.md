@@ -255,16 +255,16 @@ class AbhijithWarrier(Engineer):
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=lWKCyp4EgPQ"><img src="https://i.ytimg.com/vi/lWKCyp4EgPQ/hq720.jpg" alt="Rethink the Concept: Your API Said 200 OK. Your Browser Said No. CORS Explained 🔐 #webdevelopment" width="100%"/></a>
+      <a href="https://www.youtube.com/watch?v=lWKCyp4EgPQ"><b>Rethink the Concept: Your API Said 200 OK. Your Browser Said No. CORS Explained 🔐 #webdevelopment</b></a><br/><code>2026.12.28</code>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=ABYTnTstVeo"><img src="https://i.ytimg.com/vi/ABYTnTstVeo/hq720.jpg" alt="Deep Learning Bootcamp: Day 1 — The 1958 Neuron That Couldn&#x27;t Learn XOR 🧠 #deeplearning #bootcamp" width="100%"/></a>
       <a href="https://www.youtube.com/watch?v=ABYTnTstVeo"><b>Deep Learning Bootcamp: Day 1 — The 1958 Neuron That Couldn&#x27;t Learn XOR 🧠 #deeplearning #bootcamp</b></a><br/><code>2026.12.26</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=c7Bn7vpHQbY"><img src="https://i.ytimg.com/vi/c7Bn7vpHQbY/hq720.jpg" alt="How It Actually Works: One Expired Certificate, 32 Million People Offline 🔐 #ssl #cybersecurity" width="100%"/></a>
       <a href="https://www.youtube.com/watch?v=c7Bn7vpHQbY"><b>How It Actually Works: One Expired Certificate, 32 Million People Offline 🔐 #ssl #cybersecurity</b></a><br/><code>2026.12.25</code>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.youtube.com/watch?v=JprwzU26w2A"><img src="https://i.ytimg.com/vi/JprwzU26w2A/hq720.jpg" alt="Unseen: Claude Code Mods Aren&#x27;t Sandboxed. We Built One to Prove It 🧩 #claudecode #claude #aicoding" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=JprwzU26w2A"><b>Unseen: Claude Code Mods Aren&#x27;t Sandboxed. We Built One to Prove It 🧩 #claudecode #claude #aicoding</b></a><br/><code>2026.12.23</code>
     </td>
   </tr>
 </table>
