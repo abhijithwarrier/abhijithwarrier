@@ -264,7 +264,7 @@ class AbhijithWarrier(Engineer):
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=c7Bn7vpHQbY"><img src="https://i.ytimg.com/vi/c7Bn7vpHQbY/hq720.jpg" alt="How It Actually Works: One Expired Certificate, 32 Million People Offline 🔐 #ssl #cybersecurity" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=c7Bn7vpHQbY"><b>How It Actually Works: One Expired Certificate, 32 Million People Offline 🔐 #ssl #cybersecurity</b></a><br/><code>2026.12.26</code>
+      <a href="https://www.youtube.com/watch?v=c7Bn7vpHQbY"><b>How It Actually Works: One Expired Certificate, 32 Million People Offline 🔐 #ssl #cybersecurity</b></a><br/><code>2026.12.25</code>
     </td>
   </tr>
 </table>
