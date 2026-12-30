@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.28  <a href="https://awdevrethought.com/learning/MTc5ODQ2NzUyMDIzMw/">AW Dev Rethought Flash: Anthropic Switches Off Hidden Claude Desktop Device Check</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.30  <a href="https://awdevrethought.com/learning/MTc5ODM3NDkxNjgzOA/">Product Engineering: The Prototype That Became Production</a>
++ 2026.12.29  <a href="https://awdevrethought.com/learning/MTc5ODU1MzM0MzA1NQ/">AW Dev Rethought Flash: Linux Kernel &#39;BunkerBuster&#39; Flaw Lets IPv6 Bypass Firewalls</a>
++ 2026.12.29  <a href="https://awdevrethought.com/learning/MTc5ODU1ODQ1NTIyNw/">AW Dev Rethought Flash: Google Confirms Attacker Copied Gemini 4 Model Code</a>
++ 2026.12.28  <a href="https://awdevrethought.com/learning/MTc5ODQ2NzUyMDIzMw/">AW Dev Rethought Flash: Anthropic Switches Off Hidden Claude Desktop Device Check</a>
 + 2026.12.28  <a href="https://awdevrethought.com/learning/MTc5ODM3MzU5NjY2MA/">AI in Production: Why Agent Permissions Are the New Attack Surface</a>
-+ 2026.12.26  <a href="https://awdevrethought.com/learning/MTc5ODIxODExNjQyNA/">AW Dev Rethought Radar | Keys, Code &amp; Capital &lpar;Dec 20 – Dec 26&rpar;</a>
-+ 2026.12.25  <a href="https://awdevrethought.com/learning/MTc5Nzc3OTI2NTExNQ/">Observability in Practice: Cardinality Is the Hidden Cost of Observability</a>
-+ 2026.12.25  <a href="https://awdevrethought.com/learning/MTc5ODIwMjQzNzkwOA/">AW Dev Rethought Flash: Backdoor Found in Debian and Ubuntu&#39;s anacron Package</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
