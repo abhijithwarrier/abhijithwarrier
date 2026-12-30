@@ -260,11 +260,11 @@ class AbhijithWarrier(Engineer):
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=ABYTnTstVeo"><img src="https://i.ytimg.com/vi/ABYTnTstVeo/hq720.jpg" alt="Deep Learning Bootcamp: Day 1 — The 1958 Neuron That Couldn&#x27;t Learn XOR 🧠 #deeplearning #bootcamp" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=ABYTnTstVeo"><b>Deep Learning Bootcamp: Day 1 — The 1958 Neuron That Couldn&#x27;t Learn XOR 🧠 #deeplearning #bootcamp</b></a><br/><code>2026.12.26</code>
+      <a href="https://www.youtube.com/watch?v=ABYTnTstVeo"><b>Deep Learning Bootcamp: Day 1 — The 1958 Neuron That Couldn&#x27;t Learn XOR 🧠 #deeplearning #bootcamp</b></a><br/><code>2026.12.27</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=c7Bn7vpHQbY"><img src="https://i.ytimg.com/vi/c7Bn7vpHQbY/hq720.jpg" alt="How It Actually Works: One Expired Certificate, 32 Million People Offline 🔐 #ssl #cybersecurity" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=c7Bn7vpHQbY"><b>How It Actually Works: One Expired Certificate, 32 Million People Offline 🔐 #ssl #cybersecurity</b></a><br/><code>2026.12.25</code>
+      <a href="https://www.youtube.com/watch?v=c7Bn7vpHQbY"><b>How It Actually Works: One Expired Certificate, 32 Million People Offline 🔐 #ssl #cybersecurity</b></a><br/><code>2026.12.26</code>
     </td>
   </tr>
 </table>
