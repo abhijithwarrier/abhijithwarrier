@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2026.12.30  <a href="https://awdevrethought.com/learning/MTc5ODM3NDkxNjgzOA/">Product Engineering: The Prototype That Became Production</a>
-+ 2026.12.29  <a href="https://awdevrethought.com/learning/MTc5ODU1MzM0MzA1NQ/">AW Dev Rethought Flash: Linux Kernel &#39;BunkerBuster&#39; Flaw Lets IPv6 Bypass Firewalls</a>
-+ 2026.12.29  <a href="https://awdevrethought.com/learning/MTc5ODU1ODQ1NTIyNw/">AW Dev Rethought Flash: Google Confirms Attacker Copied Gemini 4 Model Code</a>
-+ 2026.12.28  <a href="https://awdevrethought.com/learning/MTc5ODQ2NzUyMDIzMw/">AW Dev Rethought Flash: Anthropic Switches Off Hidden Claude Desktop Device Check</a>
-+ 2026.12.28  <a href="https://awdevrethought.com/learning/MTc5ODM3MzU5NjY2MA/">AI in Production: Why Agent Permissions Are the New Attack Surface</a>
+<!-- BLOG-POST-LIST:START -->+ 2026.12.31  <a href="https://awdevrethought.com/learning/MTc5ODY5MTc4NTc4NQ/">AW Dev Rethought Flash: Zoho Confirms Customer Records Stolen via Employee Accounts</a>
++ 2026.12.31  <a href="https://awdevrethought.com/learning/MTc5ODY5NDM3NDU4OQ/">AW Dev Rethought Flash: NSA Names P-256, DSA and Diffie-Hellman at Risk</a>
++ 2026.12.31  <a href="https://awdevrethought.com/learning/MTc5ODYxMjk4MTA2MA/">AW Dev Rethought Flash: Apache Foundation Breached Through Its Own Syncope Demo</a>
++ 2026.12.30  <a href="https://awdevrethought.com/learning/MTc5ODYzMzczNDA1NQ/">AW Dev Rethought Flash: iPhone Stealer Hides C2 Servers in Brand Logos</a>
++ 2026.12.30  <a href="https://awdevrethought.com/learning/MTc5ODM3NDkxNjgzOA/">Product Engineering: The Prototype That Became Production</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
