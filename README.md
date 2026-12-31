@@ -256,7 +256,7 @@ class AbhijithWarrier(Engineer):
   <tr>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=b0Yx0WdtcDA"><img src="https://i.ytimg.com/vi/b0Yx0WdtcDA/hq720.jpg" alt="What Went Wrong: One Command Wiped 300GB of GitLab&#x27;s Database 💾 #gitlab #postgresql #backup #devops" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=b0Yx0WdtcDA"><b>What Went Wrong: One Command Wiped 300GB of GitLab&#x27;s Database 💾 #gitlab #postgresql #backup #devops</b></a><br/><code>2026.12.31</code>
+      <a href="https://www.youtube.com/watch?v=b0Yx0WdtcDA"><b>What Went Wrong: One Command Wiped 300GB of GitLab&#x27;s Database 💾 #gitlab #postgresql #backup #devops</b></a><br/><code>2026.12.30</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=lWKCyp4EgPQ"><img src="https://i.ytimg.com/vi/lWKCyp4EgPQ/hq720.jpg" alt="Rethink the Concept: Your API Said 200 OK. Your Browser Said No. CORS Explained 🔐 #webdevelopment" width="100%"/></a>
@@ -264,7 +264,7 @@ class AbhijithWarrier(Engineer):
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=ABYTnTstVeo"><img src="https://i.ytimg.com/vi/ABYTnTstVeo/hq720.jpg" alt="Deep Learning Bootcamp: Day 1 — The 1958 Neuron That Couldn&#x27;t Learn XOR 🧠 #deeplearning #bootcamp" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=ABYTnTstVeo"><b>Deep Learning Bootcamp: Day 1 — The 1958 Neuron That Couldn&#x27;t Learn XOR 🧠 #deeplearning #bootcamp</b></a><br/><code>2026.12.27</code>
+      <a href="https://www.youtube.com/watch?v=ABYTnTstVeo"><b>Deep Learning Bootcamp: Day 1 — The 1958 Neuron That Couldn&#x27;t Learn XOR 🧠 #deeplearning #bootcamp</b></a><br/><code>2026.12.26</code>
     </td>
   </tr>
 </table>
