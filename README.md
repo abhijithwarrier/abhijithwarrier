@@ -256,11 +256,11 @@ class AbhijithWarrier(Engineer):
   <tr>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=KE8Q7Ogp_JU"><img src="https://i.ytimg.com/vi/KE8Q7Ogp_JU/hq720.jpg" alt="Dev Career: It Passed Every Test. Why Your Team Lead Still Said No 🔍" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=KE8Q7Ogp_JU"><b>Dev Career: It Passed Every Test. Why Your Team Lead Still Said No 🔍</b></a><br/><code>2027.01.01</code>
+      <a href="https://www.youtube.com/watch?v=KE8Q7Ogp_JU"><b>Dev Career: It Passed Every Test. Why Your Team Lead Still Said No 🔍</b></a><br/><code>2027.01.02</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=b0Yx0WdtcDA"><img src="https://i.ytimg.com/vi/b0Yx0WdtcDA/hq720.jpg" alt="What Went Wrong: One Command Wiped 300GB of GitLab&#x27;s Database 💾 #gitlab #postgresql #backup #devops" width="100%"/></a>
-      <a href="https://www.youtube.com/watch?v=b0Yx0WdtcDA"><b>What Went Wrong: One Command Wiped 300GB of GitLab&#x27;s Database 💾 #gitlab #postgresql #backup #devops</b></a><br/><code>2026.12.30</code>
+      <a href="https://www.youtube.com/watch?v=b0Yx0WdtcDA"><b>What Went Wrong: One Command Wiped 300GB of GitLab&#x27;s Database 💾 #gitlab #postgresql #backup #devops</b></a><br/><code>2026.12.31</code>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.youtube.com/watch?v=lWKCyp4EgPQ"><img src="https://i.ytimg.com/vi/lWKCyp4EgPQ/hq720.jpg" alt="Rethink the Concept: Your API Said 200 OK. Your Browser Said No. CORS Explained 🔐 #webdevelopment" width="100%"/></a>
