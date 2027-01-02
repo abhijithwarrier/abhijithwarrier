@@ -235,11 +235,11 @@ class AbhijithWarrier(Engineer):
 
 <pre>
 <b>➜ ~</b> tail -n 5 ~/awdevrethought/posts.log
-<!-- BLOG-POST-LIST:START -->+ 2027.01.01  <a href="https://awdevrethought.com/learning/MTc5ODM3NTYzMjM3Ng/">Networking Internals: BGP: The Protocol Holding the Internet Together With Trust</a>
+<!-- BLOG-POST-LIST:START -->+ 2027.01.02  <a href="https://awdevrethought.com/learning/MTc5ODg4MzI3ODE5MQ/">AW Dev Rethought Radar | Stolen Keys, Sunset Auth &amp; Stacked Silicon &lpar;Dec 27 – Jan 2&rpar;</a>
++ 2027.01.02  <a href="https://awdevrethought.com/learning/MTc5ODg2MDM3MTQ0Mg/">AW Dev Rethought Flash: Plaud Breach Exposes Recordings, Transcripts and AI Summaries</a>
++ 2027.01.01  <a href="https://awdevrethought.com/learning/MTc5ODgxODY3NTg2Nw/">AW Dev Rethought Flash: Zapier Breach Exposes Customer Records and Zap Secrets</a>
++ 2027.01.01  <a href="https://awdevrethought.com/learning/MTc5ODM3NTYzMjM3Ng/">Networking Internals: BGP: The Protocol Holding the Internet Together With Trust</a>
 + 2026.12.31  <a href="https://awdevrethought.com/learning/MTc5ODY5MTc4NTc4NQ/">AW Dev Rethought Flash: Zoho Confirms Customer Records Stolen via Employee Accounts</a>
-+ 2026.12.31  <a href="https://awdevrethought.com/learning/MTc5ODY5NDM3NDU4OQ/">AW Dev Rethought Flash: NSA Names P-256, DSA and Diffie-Hellman at Risk</a>
-+ 2026.12.31  <a href="https://awdevrethought.com/learning/MTc5ODYxMjk4MTA2MA/">AW Dev Rethought Flash: Apache Foundation Breached Through Its Own Syncope Demo</a>
-+ 2026.12.30  <a href="https://awdevrethought.com/learning/MTc5ODM3NDkxNjgzOA/">Product Engineering: The Prototype That Became Production</a>
 <!-- BLOG-POST-LIST:END -->
 </pre>
 
